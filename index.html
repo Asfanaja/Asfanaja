@@ -164,8 +164,8 @@ nav,nav.top{flex-wrap:nowrap;justify-content:space-between;gap:6px;padding:calc(
 <footer id="kontak"><h2>Mari buat sesuatu bersama</h2><p>Terbuka untuk proyek foto, video, dan konten.</p><div id="contact"></div></footer>
 <script>
 // ===== UBAH DI SINI =====
-const WA="";      // contoh: "6281234567890"
-const EMAIL="";   // contoh: "nama@email.com"
+const WA="628502447936";
+const EMAIL="Asfanajaofficial@gmail.com";
 const SLIDES=matchMedia("(max-width:700px)").matches?["sp1.jpg","sp2.jpg","sp3.jpg","sp8.jpg","sp10.jpg","sp13.jpg","sp14.jpg","sp18.jpg"]:["hero.mp4","bts1.jpg","bts2.jpg","bts3.jpg","bts4.jpg","bts5.jpg"]; // foto BTS
 // Isi tiap tipe dengan nama file, contoh: ["foto1.jpg","iklan.mp4"]
 const WORKS={
@@ -232,7 +232,7 @@ let sx=0;box.addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:t
 box.addEventListener("touchend",e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)slide(d<0?1:-1)});
 draw();
 const link=(h,t)=>`<a class="btn" href="${h}" target="_blank" rel="noopener">${t}</a>`;
-$("contact").innerHTML=(WA?link("https://wa.me/"+WA,"WhatsApp"):"")+(EMAIL?link("mailto:"+EMAIL,"Email"):"")+link("https://www.linkedin.com/in/asfa-naja-328051222/","LinkedIn");
+$("contact").innerHTML=(WA?link("https://wa.me/"+WA,"WhatsApp"):"")+(EMAIL?link("mailto:"+EMAIL,"Email"):"")+link("https://www.instagram.com/asfanaja_","Instagram")+link("https://www.linkedin.com/in/asfa-naja-328051222/","LinkedIn");
 const menu=document.querySelector("nav");let hideT;
 const showMenu=()=>{const atTop=scrollY<10;menu.classList.toggle("top",atTop);menu.classList.remove("off");clearTimeout(hideT);if(!atTop)hideT=setTimeout(()=>{if(!menu.matches(":hover"))menu.classList.add("off");else showMenu()},5000)};
 addEventListener("scroll",showMenu,{passive:true});
