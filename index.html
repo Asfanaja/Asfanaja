@@ -107,6 +107,17 @@ nav.top{background:linear-gradient(90deg,#030111,#110440 50%,#030111)}
 @media(prefers-reduced-motion:reduce){.ticker>div{animation:none}}
 .ticker{padding-block:7px;border-block-width:1px;box-shadow:0 8px 20px rgba(0,0,0,.7),0 -6px 14px rgba(0,0,0,.45)}
 .ticker span{font-size:.7rem;font-weight:500;letter-spacing:.2em}.ticker i{font-style:normal;margin-inline:1.4em}.ticker>div{animation-duration:55s}
+@media(max-width:700px){
+nav,nav.top{flex-wrap:nowrap;justify-content:space-between;gap:6px;padding:calc(env(safe-area-inset-top,0px) + 13px) 12px 13px;font-size:.78rem}
+.view{display:block;margin-top:48px;min-height:0;height:520px;padding:0}
+.view .me{left:0;top:auto;bottom:0;width:50%;height:auto;aspect-ratio:1/1.98;max-height:100%;object-fit:cover;object-position:50% 20%}
+.view .copy{position:absolute;left:52%;right:10px;bottom:56px}
+.view .copy h1{font-size:clamp(1.1rem,5.6vw,1.7rem);line-height:1.2}
+.view .copy p{font-size:.72rem;line-height:1.55;margin:8px 0 12px}
+.view .copy .btn{display:block;width:100%;max-width:150px;text-align:center;font-size:.72rem;padding:6px 8px;margin:0 0 7px}
+.view .pop{width:136px;top:10px;right:10px}.view .pop a{font-size:.62rem}.view .pop a>span:last-child{padding:5px 2px}.view .pop b{width:30px;height:30px;font-size:.7rem}.view .pop button{width:22px;height:22px;top:3px;right:3px;font-size:14px}
+.view .ctrl{right:8px;bottom:8px}.view .ctrl .btn{font-size:.7rem;padding:3px 12px;margin:0 0 0 6px}
+}
 </style></head><body>
 <nav><a href="#karya">Karya</a><a href="#tentang">Tentang</a><a href="#pengalaman">Pengalaman</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a></nav>
 <main>
@@ -146,9 +157,9 @@ const SLIDES=["hero.mp4","bts1.jpg","bts2.jpg","bts3.jpg","bts4.jpg","bts5.jpg"]
 // Isi tiap tipe dengan nama file, contoh: ["foto1.jpg","iklan.mp4"]
 const WORKS={
  "Photography":{"Event":["ev1.jpg", "ev2.jpg", "ev3.jpg", "ev4.jpg", "ev5.jpg", "ev6.jpg", "ev7.jpg", "ev8.jpg", "ev9.jpg", "ev10.jpg", "ev11.jpg", "ev12.jpg", "ev13.jpg", "ev14.jpg", "ev15.jpg", "ev16.jpg", "ev17.jpg", "ev18.jpg"],"Sport":["sp1.jpg", "sp2.jpg", "sp3.jpg", "sp4.jpg", "sp5.jpg", "sp6.jpg", "sp7.jpg", "sp8.jpg", "sp9.jpg", "sp10.jpg", "sp11.jpg", "sp12.jpg", "sp13.jpg", "sp14.jpg", "sp15.jpg", "sp16.jpg", "sp17.jpg", "sp18.jpg", "sp19.jpg", "sp20.jpg"]},
- "Content & Social Media":{"Talking Head":["th1.mp4","th2.mp4","th3.mp4","th4.mp4","th5.mp4","th6.mp4","th7.mp4"],"Property":{"Beautyshoot":["thb1.mp4","thb2.mp4","thb3.mp4"],"Entertain":["the1.mp4","the2.mp4","the3.mp4","the4.mp4","the5.mp4","the6.mp4","the7.mp4","the8.mp4","the9.mp4"],"Talent Promo":["thp1.mp4","thp2.mp4","thp3.mp4","thp4.mp4"]},"Cinematic":["thc1.mp4","thc2.mp4","thc3.mp4","thc4.mp4","thc5.mp4"]},
- "Commercial Video":{"Properti":["hero.mp4"],"Promosi Brand":[],"Event Documentation":["cv2.mp4"],"Short Movie":["cv1.mp4"]},
- "Design Grafis":{"Poster":[],"Feed Media Sosial":[],"Branding":[]},
+ "Content & Social Media":{"Talking Head":["th1.mp4","th2.mp4","th3.mp4","th4.mp4","th5.mp4","th6.mp4","th7.mp4","th8.mp4"],"Property":{"Beautyshoot":["thb1.mp4","thb2.mp4","thb3.mp4","thb4.mp4","thb5.mp4","thb6.mp4"],"Entertain":["the1.mp4","the2.mp4","the3.mp4","the4.mp4","the5.mp4","the6.mp4","the7.mp4","the8.mp4","the9.mp4"],"Talent Promo":["thp1.mp4","thp2.mp4","thp3.mp4","thp4.mp4","thp5.mp4","thp6.mp4"]},"Cinematic":["thc1.mp4","thc2.mp4","thc3.mp4","thc4.mp4","thc5.mp4"]},
+ "Commercial Video":{"Event Documentation":["cv2.mp4","cv3.mp4"],"Short Movie":["cv1.mp4"]},
+ "Design Grafis":{"Poster":["ds4.jpg","ds6.jpg","ds7.jpg","ds10.jpg","ds11.jpg","ds14.jpg","ds15.jpg"],"Feed Media Sosial":["ds1.jpg","ds2.jpg","ds3.jpg","ds5.jpg","ds8.jpg","ds9.jpg","ds13.jpg"],"Branding":[]},
  "Behind the Scene":{"Ujian Hidup (Series 2020)":[],"Alien Nyantri (Series 2021)":[],"Barokah Gusdur (Short Movie 2022)":[],"Reflection (Short Movie 2022)":[],"Luqothoh (Film Panjang 2023)":["bts1.jpg","bts2.jpg","bts3.jpg","bts4.jpg","bts5.jpg"],"Yang Tersembunyi 1 (Series 2023)":[],"Yang Tersembunyi 2 (Series 2024)":[]}
 };
 // ========================
