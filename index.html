@@ -131,8 +131,23 @@ nav,nav.top{flex-wrap:nowrap;justify-content:space-between;gap:6px;padding:calc(
 .view .ctrl{display:none}
 @media(max-width:700px){.ticker{padding-block:4px}.ticker span{font-size:.5rem;letter-spacing:.14em}.ticker i{margin-inline:1em}.ticker>div{animation-duration:40s}.view .copy{bottom:28px}}
 .view video.ytm{object-fit:cover}
+.vlogs{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.vlogs figure{margin:0}.vlogs iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000}.vlogs figcaption{padding-top:8px}
+.shead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 40px;margin-bottom:34px}.shead h2{margin:0;text-transform:uppercase;font-size:clamp(1.9rem,4.4vw,3.1rem)}.shead p{margin:0;max-width:38ch;color:var(--mut);font-size:.92rem}
+.eye{display:flex;align-items:center;gap:10px;color:var(--acc);font-size:.85rem;margin-bottom:8px}.eye::before{content:"";width:42px;height:1px;background:currentColor}
+.about{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:center}.about>p{margin:0;font-size:1.1rem}
+.stats{margin:0}.stats div{display:flex;flex-direction:column;align-items:flex-end;padding:14px 0;border-bottom:1px solid var(--line)}.stats dt{font-size:2.4rem;font-weight:600;line-height:1}.stats dd{margin:4px 0 0;color:var(--mut);font-size:.85rem}
+.svcs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.svc,#jobs .job,#kirim{background:linear-gradient(145deg,rgba(255,255,255,.11),rgba(255,255,255,.03));border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.svc{padding:24px;transition:transform .25s,border-color .25s}.svc:hover{transform:translateY(-5px);border-color:#c8a27a}.svc p{margin:8px 0 0;color:var(--mut);font-size:.9rem}.svc h3{font-size:1.3rem}
+.ic{display:grid;place-items:center;width:48px;height:48px;border-radius:12px;background:#c8a27a;margin-bottom:28px}.ic svg{width:26px;height:26px;fill:none;stroke:#0c0c0c;stroke-width:1.6;stroke-linejoin:round}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.tools span{border:1px solid var(--line);border-radius:99px;padding:5px 16px;font-size:.85rem}
+#jobs{display:grid;gap:14px}#jobs .job{padding:22px 26px;margin:0}
+footer{padding:80px 24px;text-align:left}.kontak{max-width:1052px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:48px}.kontak h2{text-transform:uppercase}
+#kirim{padding:24px;display:grid;gap:14px}#kirim label{display:grid;gap:4px;font-size:.85rem}#kirim input,#kirim textarea{width:100%;font:inherit;color:#fff;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:10px;padding:10px 12px}#kirim .btn{margin:0;justify-self:start}
+@media(max-width:700px){.about,.kontak{grid-template-columns:1fr;gap:28px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stats div{align-items:center}section{padding-top:64px}}
+.svc[data-cat]{cursor:pointer}.go{display:block;margin-top:16px;color:var(--acc);font-size:.85rem}
 </style></head><body>
-<nav><a href="#karya">Karya</a><a href="#tentang">Tentang</a><a href="#pengalaman">Pengalaman</a><a href="#keahlian">Keahlian</a><a href="#kontak">Kontak</a></nav>
+<nav><a href="#keahlian">Keahlian</a><a href="#tentang">Tentang</a><a href="#karya">Karya</a><a href="#pengalaman">Pengalaman</a><a href="#kontak">Kontak</a></nav>
 <main>
 <header class="view"><div id="slides"></div><div class="shade"></div>
 <aside class="pop" id="pop"><a href="https://www.youtube.com/watch?v=FwdsvPq4y8s" target="_blank" rel="noopener"><span class="thumb reel"><img src="bts3.jpg" alt=""><img src="bts1.jpg" alt=""><img src="bts2.jpg" alt=""><b>▶</b></span><span>Tonton video di YouTube</span></a><button type="button" aria-label="Tutup video" onclick="document.getElementById('pop').hidden=true">×</button></aside>
@@ -145,23 +160,19 @@ nav,nav.top{flex-wrap:nowrap;justify-content:space-between;gap:6px;padding:calc(
 </header>
 <div class="ticker" role="marquee" aria-label="Corporate Communication, Photography, Videography, Digital Marketing, Creative Production"><div aria-hidden="true"><span>CORPORATE COMMUNICATION<i style="color:#e79ab0">✳&#xFE0E;</i>PHOTOGRAPHY<i style="color:#e79ab0">✳&#xFE0E;</i>VIDEOGRAPHY<i style="color:#c8a27a">✳&#xFE0E;</i>DIGITAL MARKETING<i style="color:#7fa8ff">✳&#xFE0E;</i>CREATIVE PRODUCTION<i style="color:#b79cff">✳&#xFE0E;</i>CORPORATE COMMUNICATION<i style="color:#e79ab0">✳&#xFE0E;</i>PHOTOGRAPHY<i style="color:#e79ab0">✳&#xFE0E;</i>VIDEOGRAPHY<i style="color:#c8a27a">✳&#xFE0E;</i>DIGITAL MARKETING<i style="color:#7fa8ff">✳&#xFE0E;</i>CREATIVE PRODUCTION<i style="color:#b79cff">✳&#xFE0E;</i>CORPORATE COMMUNICATION<i style="color:#e79ab0">✳&#xFE0E;</i>PHOTOGRAPHY<i style="color:#e79ab0">✳&#xFE0E;</i>VIDEOGRAPHY<i style="color:#c8a27a">✳&#xFE0E;</i>DIGITAL MARKETING<i style="color:#7fa8ff">✳&#xFE0E;</i>CREATIVE PRODUCTION<i style="color:#b79cff">✳&#xFE0E;</i></span><span>CORPORATE COMMUNICATION<i style="color:#e79ab0">✳&#xFE0E;</i>PHOTOGRAPHY<i style="color:#e79ab0">✳&#xFE0E;</i>VIDEOGRAPHY<i style="color:#c8a27a">✳&#xFE0E;</i>DIGITAL MARKETING<i style="color:#7fa8ff">✳&#xFE0E;</i>CREATIVE PRODUCTION<i style="color:#b79cff">✳&#xFE0E;</i>CORPORATE COMMUNICATION<i style="color:#e79ab0">✳&#xFE0E;</i>PHOTOGRAPHY<i style="color:#e79ab0">✳&#xFE0E;</i>VIDEOGRAPHY<i style="color:#c8a27a">✳&#xFE0E;</i>DIGITAL MARKETING<i style="color:#7fa8ff">✳&#xFE0E;</i>CREATIVE PRODUCTION<i style="color:#b79cff">✳&#xFE0E;</i>CORPORATE COMMUNICATION<i style="color:#e79ab0">✳&#xFE0E;</i>PHOTOGRAPHY<i style="color:#e79ab0">✳&#xFE0E;</i>VIDEOGRAPHY<i style="color:#c8a27a">✳&#xFE0E;</i>DIGITAL MARKETING<i style="color:#7fa8ff">✳&#xFE0E;</i>CREATIVE PRODUCTION<i style="color:#b79cff">✳&#xFE0E;</i></span></div></div>
 
-<section id="karya"><h2>Karya pilihan</h2>
+<section id="keahlian"><div class="shead"><div><span class="eye">Layanan</span><h2>Apa yang saya kerjakan</h2></div><p>Dari konsep, pengambilan gambar, penyuntingan, sampai publikasi.</p></div><div class="svcs"><article class="svc" data-cat="Commercial Video" role="button" tabindex="0"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7h12v10H3zM15 11l6-3v8l-6-3"/></svg></span><h3>Video &amp; Film</h3><p>Sinematografi, asisten sutradara, penyuntingan, motion graphics, dan koordinasi produksi.</p><span class="go">Lihat karya →</span></article><article class="svc" data-cat="Photography" role="button" tabindex="0"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg></span><h3>Fotografi</h3><p>Komersial, produk, arsitektur, interior, acara, olahraga, dan potret.</p><span class="go">Lihat karya →</span></article><article class="svc" data-cat="Content &amp; Social Media" role="button" tabindex="0"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><h3>Konten &amp; Komunikasi</h3><p>Strategi konten, media sosial, copywriting, humas, dan pemasaran digital.</p><span class="go">Lihat karya →</span></article><article class="svc" data-cat="Design Grafis" role="button" tabindex="0"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg></span><h3>Desain Grafis</h3><p>Poster, feed media sosial, dan materi promosi.</p><span class="go">Lihat karya →</span></article></div>
+<p class="tools"><span>Premiere Pro</span><span>DaVinci Resolve</span><span>CapCut</span><span>After Effects</span><span>Photoshop</span><span>Canva</span></p></section>
+<section id="tentang"><div class="shead"><div><span class="eye">Tentang saya</span><h2>Cerita di balik kamera</h2></div><p>Lulusan S1 Komunikasi dan Penyiaran Islam, Universitas Hasyim Asy’ari (IPK 3,88/4,00).</p></div><div class="about"><p>Pengalaman saya mencakup produksi film, hubungan masyarakat, pemasaran digital, serta fotografi komersial, acara, olahraga, dan institusi. Bersama Rumah Produksi Tebuireng, saya juga terlibat dalam ratusan konten digital.</p>
+<dl class="stats"><div><dt>1</dt><dd>Film panjang</dd></div><div><dt>7</dt><dd>Film pendek</dd></div><div><dt>4</dt><dd>Serial</dd></div></dl></div></section>
+<section id="karya"><div class="shead"><div><span class="eye">Portofolio</span><h2>Karya pilihan</h2></div><p>Buka folder untuk melihat foto, video, desain, dan vlog yang saya kerjakan.</p></div>
 <div id="works"></div></section>
 
-<section id="tentang"><h2>Tentang saya</h2>
-<p style="max-width:65ch">Saya lulusan S1 Komunikasi dan Penyiaran Islam, Universitas Hasyim Asy’ari (IPK 3,88/4,00). Pengalaman saya mencakup produksi film, hubungan masyarakat, pemasaran digital, serta fotografi komersial, acara, olahraga, dan institusi.</p>
-<p style="max-width:65ch">Bersama Rumah Produksi Tebuireng, saya terlibat dalam <strong>1 film panjang, 7 film pendek, 4 serial</strong>, dan ratusan konten digital.</p></section>
 
-<section id="pengalaman"><h2>Pengalaman</h2><div id="jobs"></div></section>
 
-<section id="keahlian"><h2>Keahlian</h2><div class="grid">
-<div><h3>Video dan film</h3><p>Sinematografi, pengoperasian kamera, penyutradaraan (asisten), penyuntingan, motion graphics, koordinasi produksi.</p></div>
-<div><h3>Fotografi</h3><p>Komersial dan produk, arsitektur dan interior, acara, olahraga, potret, pencahayaan, retouching.</p></div>
-<div><h3>Komunikasi</h3><p>Strategi konten, media sosial, copywriting, humas, pemasaran digital, pengembangan merek.</p></div>
-<div><h3>Perangkat</h3><p>Premiere Pro, DaVinci Resolve, CapCut, After Effects, Photoshop, Canva.</p></div>
-</div><p>Bahasa Indonesia (bahasa ibu), Inggris (menengah).</p></section>
+<section id="pengalaman"><div class="shead"><div><span class="eye">Perjalanan</span><h2>Pengalaman kerja</h2></div></div><div id="jobs"></div></section>
 </main>
-<footer id="kontak"><h2>Mari buat sesuatu bersama</h2><p>Terbuka untuk proyek foto, video, dan konten.</p><div id="contact"></div></footer>
+<footer id="kontak"><div class="kontak"><div><span class="eye">Kontak</span><h2>Mari buat sesuatu bersama</h2><p>Terbuka untuk proyek foto, video, dan konten.</p><div id="contact"></div></div>
+<form id="kirim"><label>Nama<input name="n" required></label><label>Kebutuhan<input name="k" placeholder="Video, foto, desain…"></label><label>Pesan<textarea name="p" rows="4" required></textarea></label><button class="btn on">Kirim lewat WhatsApp</button></form></div></footer>
 <script>
 // ===== UBAH DI SINI =====
 const WA="628502447936";
@@ -173,7 +184,16 @@ const WORKS={
  "Content & Social Media":{"Talking Head":["th1.mp4","th2.mp4","th3.mp4","th4.mp4","th5.mp4","th6.mp4","th7.mp4","th8.mp4"],"Property":{"Beautyshoot":["thb1.mp4","thb2.mp4","thb3.mp4","thb4.mp4","thb5.mp4","thb6.mp4"],"Entertain":["the1.mp4","the2.mp4","the3.mp4","the4.mp4","the5.mp4","the6.mp4","the7.mp4","the8.mp4","the9.mp4"],"Talent Promo":["thp1.mp4","thp2.mp4","thp3.mp4","thp4.mp4","thp5.mp4","thp6.mp4"]},"Cinematic":["thc1.mp4","thc2.mp4","thc3.mp4","thc4.mp4","thc5.mp4"]},
  "Commercial Video":{"Event Documentation":["cv2.mp4","cv3.mp4"],"Short Movie":["cv1.mp4"]},
  "Design Grafis":{"Poster":["ds4.jpg","ds6.jpg","ds7.jpg","ds10.jpg","ds11.jpg","ds14.jpg","ds15.jpg"],"Feed Media Sosial":["ds1.jpg","ds2.jpg","ds3.jpg","ds5.jpg","ds8.jpg","ds9.jpg","ds13.jpg"],"Branding":[]},
- "Behind the Scene":{"Ujian Hidup (Series 2020)":[],"Alien Nyantri (Series 2021)":[],"Barokah Gusdur (Short Movie 2022)":[],"Reflection (Short Movie 2022)":[],"Luqothoh (Film Panjang 2023)":["bts1.jpg","bts2.jpg","bts3.jpg","bts4.jpg","bts5.jpg"],"Yang Tersembunyi 1 (Series 2023)":[],"Yang Tersembunyi 2 (Series 2024)":[]}
+ "Behind the Scene":{"Ujian Hidup (Series 2020)":[],"Alien Nyantri (Series 2021)":[],"Barokah Gusdur (Short Movie 2022)":[],"Reflection (Short Movie 2022)":[],"Luqothoh (Film Panjang 2023)":["bts1.jpg","bts2.jpg","bts3.jpg","bts4.jpg","bts5.jpg"],"Yang Tersembunyi 1 (Series 2023)":[],"Yang Tersembunyi 2 (Series 2024)":[]},
+ // VLOG: satu baris per video, contoh: {judul:"Nama vlog",url:"https://youtu.be/XXXXXXXXXXX"},
+ "VLOG":[
+  {judul:"Vlog Day 1 Mahasiswa lomba MTQMN BANJARMASIN 2025 (Klien Universitas Hasyim Asy'ari)",url:"https://youtu.be/-Yfmw2uN9Lg"},
+  {judul:"Vlog Day 2 Mahasiswa lomba MTQMN BANJARMASIN 2025 (Klien Universitas Hasyim Asy'ari)",url:"https://youtu.be/xMrdX6BZiEI"},
+  {judul:"Vlog Day 3 Mahasiswa lomba MTQMN BANJARMASIN 2025 (Klien Universitas Hasyim Asy'ari)",url:"https://youtu.be/aDZWbSnQY30"},
+  {judul:"Vlog Day 4 Mahasiswa lomba MTQMN BANJARMASIN 2025 (Klien Universitas Hasyim Asy'ari)",url:"https://youtu.be/51d6zvQ6MUY"},
+  {judul:"Vlog Day 5 Mahasiswa lomba MTQMN BANJARMASIN 2025 (Klien Universitas Hasyim Asy'ari)",url:"https://youtu.be/FE2nV02CL2c"},
+  {judul:"Vlog Mahasiswa lomba MKI EXPO MAGELANG (Klien Universitas Hasyim Asy'ari)",url:"https://youtu.be/FXt3bgE69bI"}
+ ]
 };
 // ========================
 const JOBS=[
@@ -204,7 +224,8 @@ const folder=(name,files,info)=>{const c=files.find(f=>!f.endsWith(".mp4"))||fil
 function draw(){
  const crumb=cat?`<p class="crumb"><button type="button" class="btn" data-back>‹ Kembali</button> ${cat}${type?" / "+type:""}${sub?" / "+sub:""}</p>`:"";
  let body;
- if(!cat)body=`<div class="folders">${Object.entries(WORKS).map(([n,t])=>folder(n,all(t),Object.keys(t).length+" folder")).join("")}</div>`;
+ if(!cat)body=`<div class="folders">${Object.entries(WORKS).map(([n,t])=>n==="VLOG"?folder(n,[],t.length?t.length+" video":"Belum ada video"):folder(n,all(t),Object.keys(t).length+" folder")).join("")}</div>`;
+ else if(cat==="VLOG")body=WORKS.VLOG.length?`<div class="vlogs">${WORKS.VLOG.map(v=>{const id=(v.url.match(/(?:youtu\.be\/|[?&]v=|shorts\/|live\/|embed\/)([\w-]{11})/)||[])[1];return `<figure>${id?`<iframe src="https://www.youtube.com/embed/${id}" title="${v.judul}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:""}<figcaption><a href="${v.url}" target="_blank" rel="noopener">${v.judul}</a></figcaption></figure>`}).join("")}</div>`:`<div class="stage">Video vlog menyusul</div>`;
  else if(!type||!Array.isArray(node()))body=`<div class="folders">${Object.entries(type?node():WORKS[cat]).map(([n,f])=>folder(n,all(f),!Array.isArray(f)?Object.keys(f).length+" folder":f.length?f.length+" karya":"Belum ada karya")).join("")}</div>`;
  else{const f=node();
   body=!f.length?`<div class="stage">Karya menyusul</div>`:`<div class="car">${f.map((x,i)=>`<div class="it">${x.endsWith(".mp4")?`<video data-src="${x}" poster="${x.replace(".mp4",".jpg")}" controls playsinline></video>`:`<img data-src="${x}" alt="${type} ${i+1}">`}</div>`).join("")}${f.length>1?`<button type="button" class="arw prev" data-go="-1" aria-label="Sebelumnya">‹</button><button type="button" class="arw next" data-go="1" aria-label="Berikutnya">›</button>`:""}<span class="num"></span></div>`}
@@ -246,4 +267,8 @@ const again=()=>{if(v.paused)v.play().catch(()=>{v.controls=true})};
 v.addEventListener("ended",()=>{v.currentTime=0;again()});
 addEventListener("pageshow",again);document.addEventListener("visibilitychange",()=>{if(!document.hidden)again()});
 addEventListener("touchstart",again,{once:true,passive:true})}
+document.getElementById("kirim")?.addEventListener("submit",e=>{e.preventDefault();const f=e.target.elements;
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent("Halo Asfa, saya "+f.n.value+(f.k.value?" (kebutuhan: "+f.k.value+")":"")+". "+f.p.value),"_blank","noopener")});
+document.querySelectorAll(".svc[data-cat]").forEach(c=>{const open=()=>{cat=c.dataset.cat;type="";sub="";k=0;draw();document.getElementById("karya").scrollIntoView({behavior:"smooth"})};
+c.addEventListener("click",open);c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}})});
 </script></body></html>
