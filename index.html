@@ -146,6 +146,10 @@ footer{padding:80px 24px;text-align:left}.kontak{max-width:1052px;margin:auto;di
 #kirim{padding:24px;display:grid;gap:14px}#kirim label{display:grid;gap:4px;font-size:.85rem}#kirim input,#kirim textarea{width:100%;font:inherit;color:#fff;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:10px;padding:10px 12px}#kirim .btn{margin:0;justify-self:start}
 @media(max-width:700px){.about,.kontak{grid-template-columns:1fr;gap:28px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stats div{align-items:center}section{padding-top:64px}}
 .svc[data-cat]{cursor:pointer}.go{display:block;margin-top:16px;color:var(--acc);font-size:.85rem}
+@media(max-width:700px){
+video.ytm{display:block;width:100vw;margin-inline:calc(50% - 50vw);height:42.62vw;object-fit:cover;background:#000}
+.view{height:350px}.view #slides,.view .shade,.view .me{top:0}
+}
 </style></head><body>
 <nav><a href="#keahlian">Keahlian</a><a href="#tentang">Tentang</a><a href="#karya">Karya</a><a href="#pengalaman">Pengalaman</a><a href="#kontak">Kontak</a></nav>
 <main>
@@ -182,7 +186,50 @@ const SLIDES=matchMedia("(max-width:700px)").matches?["sp1.jpg","sp2.jpg","sp3.j
 const WORKS={
  "Photography":{"Event":["ev1.jpg", "ev2.jpg", "ev3.jpg", "ev4.jpg", "ev5.jpg", "ev6.jpg", "ev7.jpg", "ev8.jpg", "ev9.jpg", "ev10.jpg", "ev11.jpg", "ev12.jpg", "ev13.jpg", "ev14.jpg", "ev15.jpg", "ev16.jpg", "ev17.jpg", "ev18.jpg"],"Sport":["sp1.jpg", "sp2.jpg", "sp3.jpg", "sp4.jpg", "sp5.jpg", "sp6.jpg", "sp7.jpg", "sp8.jpg", "sp9.jpg", "sp10.jpg", "sp11.jpg", "sp12.jpg", "sp13.jpg", "sp14.jpg", "sp15.jpg", "sp16.jpg", "sp17.jpg", "sp18.jpg", "sp19.jpg", "sp20.jpg"]},
  "Content & Social Media":{"Talking Head":["th1.mp4","th2.mp4","th3.mp4","th4.mp4","th5.mp4","th6.mp4","th7.mp4","th8.mp4"],"Property":{"Beautyshoot":["thb1.mp4","thb2.mp4","thb3.mp4","thb4.mp4","thb5.mp4","thb6.mp4"],"Entertain":["the1.mp4","the2.mp4","the3.mp4","the4.mp4","the5.mp4","the6.mp4","the7.mp4","the8.mp4","the9.mp4"],"Talent Promo":["thp1.mp4","thp2.mp4","thp3.mp4","thp4.mp4","thp5.mp4","thp6.mp4"]},"Cinematic":["thc1.mp4","thc2.mp4","thc3.mp4","thc4.mp4","thc5.mp4"]},
- "Commercial Video":{"Event Documentation":["cv2.mp4","cv3.mp4"],"Short Movie":["cv1.mp4"]},
+ "Commercial Video":{"Event Documentation":["cv2.mp4","cv3.mp4"],"Short Movie":["cv1.mp4","cv4.mp4"],"Series":{"Ujian Hidup 2021 (As an Assistant Cameraman)":[
+ {judul:"Ujian Hidup – Episode 1",url:"https://youtu.be/XnD6qHOtdNg"},
+ {judul:"Ujian Hidup – Episode 2",url:"https://youtu.be/QdjXi7kE3qs"},
+ {judul:"Ujian Hidup – Episode 3",url:"https://youtu.be/kgwz_EohhvY"},
+ {judul:"Ujian Hidup – Episode 4",url:"https://youtu.be/tVL4SxJ0-7Q"},
+ {judul:"Ujian Hidup – Episode 5",url:"https://youtu.be/Fd-QXj9urSw"},
+ {judul:"Ujian Hidup – Episode 6",url:"https://youtu.be/OuRZ3vNUENk"},
+ {judul:"Ujian Hidup – Episode 7",url:"https://youtu.be/udCYxuXDfdk"},
+ {judul:"Ujian Hidup – Episode 8",url:"https://youtu.be/JO72u5kT-s4"},
+ {judul:"Ujian Hidup – Episode 9",url:"https://youtu.be/yM1heKIgwzo"},
+ {judul:"Ujian Hidup – Episode 10",url:"https://youtu.be/_1ZBKh0l8y4"},
+ {judul:"Ujian Hidup – Episode 11",url:"https://youtu.be/vSnZBayjLxs"},
+ {judul:"Ujian Hidup – Episode 12",url:"https://youtu.be/lLu5wEoa9qM"},
+ {judul:"Ujian Hidup – Episode 13",url:"https://youtu.be/SVKxB_sgtas"},
+ {judul:"Ujian Hidup – Episode 14",url:"https://youtu.be/of5Rqoc8MZg"},
+ {judul:"Ujian Hidup – Episode 15",url:"https://youtu.be/9cIsNZt_Rh0"}
+],"Alien Nyantri 2022 (As a Director of Photography)":[
+ {judul:"Alien Nyantri – Episode 1",url:"https://youtu.be/i2DC_VdhGcw"},
+ {judul:"Alien Nyantri – Episode 2",url:"https://youtu.be/ZpnDc7cZaJo"},
+ {judul:"Alien Nyantri – Episode 3",url:"https://youtu.be/E08nXf5EV9E"},
+ {judul:"Alien Nyantri – Episode 4",url:"https://youtu.be/HE4Bk1tddN0"},
+ {judul:"Alien Nyantri – Episode 5",url:"https://youtu.be/DGX_iyMGkDM"},
+ {judul:"Alien Nyantri – Episode 6",url:"https://youtu.be/otEV2-BxceA"},
+ {judul:"Alien Nyantri – Episode 7",url:"https://youtu.be/SHP-BUeqZIQ"},
+ {judul:"Alien Nyantri – Episode 8",url:"https://youtu.be/ZJ96FIgKfTA"},
+ {judul:"Alien Nyantri – Episode 9",url:"https://youtu.be/gUQCkyfTK6g"},
+ {judul:"Alien Nyantri – Episode 10",url:"https://youtu.be/jOT3obx_pVQ"}
+],"Yang Tersembunyi 1 2023 (As an Assistant Director)":[
+ {judul:"Yang Tersembunyi 1 – Episode 1",url:"https://youtu.be/FQ1oyBjsC1M"},
+ {judul:"Yang Tersembunyi 1 – Episode 2",url:"https://youtu.be/o1l_vbNhykQ"},
+ {judul:"Yang Tersembunyi 1 – Episode 3",url:"https://youtu.be/el2aJvJl9WQ"},
+ {judul:"Yang Tersembunyi 1 – Episode 4",url:"https://youtu.be/ZdZK-W07v3Q"},
+ {judul:"Yang Tersembunyi 1 – Episode 5",url:"https://youtu.be/UeuhIxvqYtk"},
+ {judul:"Yang Tersembunyi 1 – Episode 6",url:"https://youtu.be/mPhpCPgmjY4"},
+ {judul:"Yang Tersembunyi 1 – Episode 7",url:"https://youtu.be/5yVZEoqd7bo"},
+ {judul:"Yang Tersembunyi 1 – Episode 8",url:"https://youtu.be/C4rsMMy59Ss"},
+ {judul:"Yang Tersembunyi 1 – Episode 9",url:"https://youtu.be/LVM-i7312gk"},
+ {judul:"Yang Tersembunyi 1 – Episode 10",url:"https://youtu.be/-RylP_oqkD4"},
+ {judul:"Yang Tersembunyi 1 – Episode 11",url:"https://youtu.be/OdrSXtG8IJM"},
+ {judul:"Yang Tersembunyi 1 – Episode 12",url:"https://youtu.be/70771QQ4-rQ"},
+ {judul:"Yang Tersembunyi 1 – Episode 13",url:"https://youtu.be/QhOV9Re0GYY"},
+ {judul:"Yang Tersembunyi 1 – Episode 14",url:"https://youtu.be/IiKTO7Johzg"},
+ {judul:"Yang Tersembunyi 1 – Episode 15",url:"https://youtu.be/x3EuKpAcoCo"}
+],"Yang Tersembunyi 2 2024 (As an Assistant Director)":[]},"Video Clip":[]},
  "Design Grafis":{"Poster":["ds4.jpg","ds6.jpg","ds7.jpg","ds10.jpg","ds11.jpg","ds14.jpg","ds15.jpg"],"Feed Media Sosial":["ds1.jpg","ds2.jpg","ds3.jpg","ds5.jpg","ds8.jpg","ds9.jpg","ds13.jpg"],"Branding":[]},
  "Behind the Scene":{"Ujian Hidup (Series 2020)":[],"Alien Nyantri (Series 2021)":[],"Barokah Gusdur (Short Movie 2022)":[],"Reflection (Short Movie 2022)":[],"Luqothoh (Film Panjang 2023)":["bts1.jpg","bts2.jpg","bts3.jpg","bts4.jpg","bts5.jpg"],"Yang Tersembunyi 1 (Series 2023)":[],"Yang Tersembunyi 2 (Series 2024)":[]},
  // VLOG: satu baris per video, contoh: {judul:"Nama vlog",url:"https://youtu.be/XXXXXXXXXXX"},
@@ -220,15 +267,17 @@ let cat="",type="",sub="",k=0;
 const all=x=>Array.isArray(x)?x:Object.values(x).flatMap(all);
 const node=()=>sub?WORKS[cat][type][sub]:WORKS[cat]?.[type];
 const box=$("works");
-const folder=(name,files,info)=>{const c=files.find(f=>!f.endsWith(".mp4"))||files.find(f=>/^(th|cv)/.test(f))?.replace(".mp4",".jpg");return `<button type="button" class="folder" data-name="${name}"><span class="cover">${c?`<img src="${c}" alt="">`:""}</span><strong>${name}</strong><small>${info}</small></button>`};
+const folder=(name,all_,info)=>{const files=all_.filter(x=>typeof x==="string");const c=files.find(f=>!f.endsWith(".mp4"))||files.find(f=>/^(th|cv)/.test(f))?.replace(".mp4",".jpg");const yv=all_.find(x=>x&&x.url),yid=yv&&yv.url.split("youtu.be/")[1];
+return `<button type="button" class="folder" data-name="${name}"><span class="cover">${c||yid?`<img src="${c||"https://i.ytimg.com/vi/"+yid+"/hqdefault.jpg"}" alt="">`:""}</span><strong>${name}</strong><small>${info}</small></button>`};
+const yt=list=>`<div class="vlogs">${list.map(v=>{const id=(v.url.match(/(?:youtu\.be\/|[?&]v=|shorts\/|live\/|embed\/)([\w-]{11})/)||[])[1];return `<figure>${id?`<iframe src="https://www.youtube.com/embed/${id}" title="${v.judul}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:""}<figcaption><a href="${v.url}" target="_blank" rel="noopener">${v.judul}</a></figcaption></figure>`}).join("")}</div>`;
 function draw(){
  const crumb=cat?`<p class="crumb"><button type="button" class="btn" data-back>‹ Kembali</button> ${cat}${type?" / "+type:""}${sub?" / "+sub:""}</p>`:"";
  let body;
  if(!cat)body=`<div class="folders">${Object.entries(WORKS).map(([n,t])=>n==="VLOG"?folder(n,[],t.length?t.length+" video":"Belum ada video"):folder(n,all(t),Object.keys(t).length+" folder")).join("")}</div>`;
- else if(cat==="VLOG")body=WORKS.VLOG.length?`<div class="vlogs">${WORKS.VLOG.map(v=>{const id=(v.url.match(/(?:youtu\.be\/|[?&]v=|shorts\/|live\/|embed\/)([\w-]{11})/)||[])[1];return `<figure>${id?`<iframe src="https://www.youtube.com/embed/${id}" title="${v.judul}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`:""}<figcaption><a href="${v.url}" target="_blank" rel="noopener">${v.judul}</a></figcaption></figure>`}).join("")}</div>`:`<div class="stage">Video vlog menyusul</div>`;
+ else if(cat==="VLOG")body=WORKS.VLOG.length?yt(WORKS.VLOG):`<div class="stage">Video vlog menyusul</div>`;
  else if(!type||!Array.isArray(node()))body=`<div class="folders">${Object.entries(type?node():WORKS[cat]).map(([n,f])=>folder(n,all(f),!Array.isArray(f)?Object.keys(f).length+" folder":f.length?f.length+" karya":"Belum ada karya")).join("")}</div>`;
  else{const f=node();
-  body=!f.length?`<div class="stage">Karya menyusul</div>`:`<div class="car">${f.map((x,i)=>`<div class="it">${x.endsWith(".mp4")?`<video data-src="${x}" poster="${x.replace(".mp4",".jpg")}" controls playsinline></video>`:`<img data-src="${x}" alt="${type} ${i+1}">`}</div>`).join("")}${f.length>1?`<button type="button" class="arw prev" data-go="-1" aria-label="Sebelumnya">‹</button><button type="button" class="arw next" data-go="1" aria-label="Berikutnya">›</button>`:""}<span class="num"></span></div>`}
+  body=!f.length?`<div class="stage">Karya menyusul</div>`:f[0].url?yt(f):`<div class="car">${f.map((x,i)=>`<div class="it">${x.endsWith(".mp4")?`<video data-src="${x}" poster="${x.replace(".mp4",".jpg")}" controls playsinline></video>`:`<img data-src="${x}" alt="${type} ${i+1}">`}</div>`).join("")}${f.length>1?`<button type="button" class="arw prev" data-go="-1" aria-label="Sebelumnya">‹</button><button type="button" class="arw next" data-go="1" aria-label="Berikutnya">›</button>`:""}<span class="num"></span></div>`}
  box.innerHTML=crumb+body;
  place();
 }
@@ -262,7 +311,7 @@ showMenu();
 // video karya selebar layar, khusus HP
 if(matchMedia("(max-width:700px)").matches){const v=document.createElement("video");v.className="ytm";v.src="hero.mp4";
 v.muted=true;v.autoplay=true;v.loop=true;v.playsInline=true;v.setAttribute("muted","");v.setAttribute("playsinline","");v.setAttribute("aria-label","Cuplikan video karya");
-document.querySelector(".view").prepend(v);v.play().catch(()=>{v.controls=true});
+document.querySelector(".ticker").after(v);v.play().catch(()=>{v.controls=true});
 const again=()=>{if(v.paused)v.play().catch(()=>{v.controls=true})};
 v.addEventListener("ended",()=>{v.currentTime=0;again()});
 addEventListener("pageshow",again);document.addEventListener("visibilitychange",()=>{if(!document.hidden)again()});
